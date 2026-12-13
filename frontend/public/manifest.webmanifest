@@ -1,0 +1,10 @@
+{
+  "name": "HEILOS Emergency Resource Coordinator",
+  "short_name": "HEILOS",
+  "description": "Offline-first community resource coordination and planning.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f2",
+  "theme_color": "#10231f",
+  "icons": [{ "src": "/heilos-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+  <title id="title">HEILOS Emergency Resource Coordinator</title><desc id="desc">Offline-first community resource planning platform.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10231f"/><stop offset="1" stop-color="#234839"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#90aa96" stroke-opacity=".10"/></pattern></defs>
+  <rect width="1400" height="420" rx="28" fill="url(#bg)"/><rect width="1400" height="420" rx="28" fill="url(#grid)"/>
+  <circle cx="1150" cy="200" r="190" fill="#b7c9a8" opacity=".05"/><circle cx="1150" cy="200" r="142" fill="none" stroke="#d5b779" stroke-opacity=".34" stroke-width="1.5"/><circle cx="1150" cy="200" r="95" fill="none" stroke="#d5b779" stroke-opacity=".24" stroke-width="1.5"/>
+  <g transform="translate(95 93)"><rect width="83" height="83" rx="22" fill="#f0f1e7"/><path d="M41.5 12 68 27v31L41.5 73 15 58V27z" fill="none" stroke="#b49356" stroke-width="3"/><path d="M37 25h9v12h12v9H46v12h-9V46H25v-9h12z" fill="#183d31"/></g>
+  <text x="95" y="242" fill="#f3f2e9" font-family="Manrope,Arial,sans-serif" font-size="67" font-weight="800" letter-spacing="11">HEILOS</text>
+  <text x="99" y="286" fill="#d2b77c" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">EMERGENCY RESOURCE COORDINATOR</text>
+  <text x="99" y="335" fill="#c2d0c4" font-family="Arial,sans-serif" font-size="17">Offline-first planning. Explainable allocation. Human-led decisions.</text>
+  <g transform="translate(970 122)" fill="none" stroke="#d7c18e" stroke-width="2"><path d="M180 0 280 58v116l-100 58-100-58V58z" opacity=".46"/><path d="M180 37 248 76v78l-68 39-68-39V76z" opacity=".64"/><path d="M180 78v77M141.5 116.5h77" stroke-width="8" stroke-linecap="round"/><circle cx="180" cy="116.5" r="18" fill="#d7c18e" stroke="none"/></g>
+  <text x="99" y="383" fill="#8fa699" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">LOCAL DATA • NO API KEYS • NO CLOUD DEPENDENCY</text>
+</svg>
